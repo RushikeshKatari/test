@@ -1,0 +1,47 @@
+{
+  "name": "testvideo.mp4",
+  "bytes": 4462215,
+  "sha256": "de2aa51bce054e8826a855eca9d160e515ac471193c595b9efc922ef08ae040e",
+  "parts": [
+    {
+      "file": "part-001.gif",
+      "frames": 2400,
+      "sha256": "652387e2c9afd26cb26fc97205f3acdc7cd93b15020d32f4d0c7617908c4a0d6"
+    },
+    {
+      "file": "part-002.gif",
+      "frames": 2400,
+      "sha256": "c2f8e908cb3bfbc24c5e52c303dea44d64d799a1a21411c23517faee4992fd63"
+    },
+    {
+      "file": "part-003.gif",
+      "frames": 2400,
+      "sha256": "c8623a58df63971770b5140b3de6e3d0ffc4e5de5e189a1c82d78f49fd38e478"
+    },
+    {
+      "file": "part-004.gif",
+      "frames": 2400,
+      "sha256": "441dbec18deb89bb747199606baf62491b07726fd33e183e8c461dae7e9ea9e0"
+    },
+    {
+      "file": "part-005.gif",
+      "frames": 2400,
+      "sha256": "bc8ef4c9569ef829c7c39c409eed904ff448168d5e20aab7fa967080f31050dc"
+    },
+    {
+      "file": "part-006.gif",
+      "frames": 2400,
+      "sha256": "4bdb50d78695725d356a661a78431ac0b5ea084166a8dcd8fddd2f863fc54708"
+    },
+    {
+      "file": "part-007.gif",
+      "frames": 2400,
+      "sha256": "89974a79eb221922ee7b7d4b2dbfc99ef9d6c83e372472829e4f7ea92b1e1024"
+    },
+    {
+      "file": "part-008.gif",
+      "frames": 1805,
+      "sha256": "ccf6d4b0448b76379374b5b56cb00735e49bfdfc882613230797e3f69bbf5529"
+    }
+  ]
+}
