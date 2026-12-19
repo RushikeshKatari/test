@@ -7,13 +7,12 @@
 
 SHA-256 `de2aa51bce054e8826a855eca9d160e515ac471193c595b9efc922ef08ae040e`
 
-**[Recover testvideo.mp4 without a camera](https://rushikeshkatari.github.io/gitbeam/decoder/#url=https%3A%2F%2Fgithub.com%2FRushikeshKatari%2Ftest%2Fblob%2Fmain%2Fgitbeam%2Fv1.0.0%2Ftransfer.json)**
+**[Recover testvideo.mp4 without a camera](https://rushikeshkatari.github.io/gitbeam/decoder/#url=https%3A%2F%2Fgithub.com%2FRushikeshKatari%2Ftest%2Fblob%2Fmain%2Fgitbeam%2Fv1.0.0%2Ftransfer.json)** · [GitBeam file (transfer.json)](https://github.com/RushikeshKatari/test/blob/main/gitbeam/v1.0.0/transfer.json)
 
 Select **Load parts** in the Decoder. Keep the tab open while it downloads and processes all eight GIFs automatically. When you see **SHA-256 matched**, select **Save file**.
 
 ### Optional camera transfer
 
-[GitBeam file](https://github.com/RushikeshKatari/test/blob/main/gitbeam/v1.0.0/transfer.json) ·
 [▶ Start transfer](https://rushikeshkatari.github.io/gitbeam/player/#url=https%3A%2F%2Fgithub.com%2FRushikeshKatari%2Ftest%2Fblob%2Fmain%2Fgitbeam%2Fv1.0.0%2Ftransfer.json) ·
 [Open Decoder](https://rushikeshkatari.github.io/gitbeam/decoder/)
 
